@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:00:04.307435+00:00",
+  "updated": "2026-12-09T06:36:24.427177+00:00",
   "servers": [
     {
       "name": "EuroAion",
@@ -9,8 +9,7 @@
       "players": null,
       "metric": "in-game",
       "note": null,
-      "unavailable": false,
-      "error": null
+      "error": "404 Client Error: Not Found for url: https://euroaion.com/en-US"
     },
     {
       "name": "AionEmpire",
@@ -39,7 +38,7 @@
       "url": "https://originaion.com",
       "version": "4.6",
       "online": true,
-      "players": 1046,
+      "players": null,
       "metric": "in-game",
       "note": null,
       "unavailable": false,
@@ -61,7 +60,7 @@
       "url": "https://aiondestiny.net",
       "version": "4.6",
       "online": true,
-      "players": 781,
+      "players": 470,
       "metric": "in-game",
       "note": null,
       "unavailable": false,
