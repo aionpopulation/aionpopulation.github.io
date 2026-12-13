@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:06:34.752055+00:00",
+  "updated": "2026-12-13T18:12:50.081105+00:00",
   "servers": [
     {
       "name": "EuroAion",
@@ -39,7 +39,7 @@
       "url": "https://originaion.com",
       "version": "4.6",
       "online": true,
-      "players": null,
+      "players": 1577,
       "metric": "in-game",
       "note": null,
       "unavailable": false,
@@ -61,7 +61,7 @@
       "url": "https://aiondestiny.net",
       "version": "4.6",
       "online": true,
-      "players": 324,
+      "players": 1694,
       "metric": "in-game",
       "note": null,
       "unavailable": false,
